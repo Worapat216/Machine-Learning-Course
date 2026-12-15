@@ -223,3 +223,19 @@ This project demonstrates how K-Means Clustering can be used to analyze househol
 **ภาษาไทย**
 
 โครงงานนี้แสดงให้เห็นถึงการนำ K-Means Clustering มาใช้วิเคราะห์รูปแบบการใช้พลังงานไฟฟ้าภายในครัวเรือน โดยสามารถแบ่งข้อมูลออกเป็น 3 กลุ่ม ได้แก่ การใช้ไฟฟ้าระดับต่ำ ปานกลาง และสูง รวมถึงมีการทดลองปรับแต่งพารามิเตอร์เพื่อหาค่าที่เหมาะสม และประเมินคุณภาพของโมเดลด้วย Silhouette Score
+
+## 11. Visualization Results
+
+The following graphs show the results of K-Means clustering on the Household Electric Power Consumption dataset.
+
+### 1. Elbow Method
+![Elbow Method](figures/elbow_method.png)
+
+### 2. Cluster Counts
+![Cluster Counts](figures/cluster_counts.png)
+
+### 3. Clustering Scatter Plot
+![Clustering Scatter Plot](figures/clustering_scatter.png)
+
+### 4. Cluster Profile
+![Cluster Profile](figures/cluster_profile.png)
