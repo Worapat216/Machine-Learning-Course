@@ -11,31 +11,38 @@ This project applies the K-Means Clustering algorithm to household electricity c
 
 โครงงานนี้เป็นการประยุกต์ใช้อัลกอริทึม K-Means Clustering กับชุดข้อมูลการใช้พลังงานไฟฟ้าภายในครัวเรือน โดยมีวัตถุประสงค์เพื่อจัดกลุ่มรูปแบบการใช้ไฟฟ้าตามคุณลักษณะที่เลือกไว้
 
-## 2. Dataset and Experiment Setup | ชุดข้อมูลและการทดลอง
+## 2. Dataset and Experiment Setup
 
-**English**
+### Dataset
 
-- Dataset: Individual Household Electric Power Consumption
-- Source: [Kaggle - Electric Power Consumption Data Set](https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set)
-- Original dataset: 2,075,259 rows
-- Dataset after cleaning: 2,049,280 rows
+This project uses the **Household Electric Power Consumption** dataset.
 
-Selected Features:
-- Global_active_power
-- Global_intensity
-- Voltage
+- **Dataset Source:** [Kaggle](https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set)
+- **Dataset File:** `household_power_consumption.txt`
+- **Original Records:** 2,075,259 rows
+- **Records After Cleaning:** 2,049,280 rows
 
-**ภาษาไทย**
+The original dataset is not included in this repository because of its large file size.
 
-- ชุดข้อมูล: การใช้พลังงานไฟฟ้าของครัวเรือน
-- แหล่งข้อมูล: Kaggle
-- ข้อมูลเริ่มต้นทั้งหมด 2,075,259 แถว
-- หลังจากทำความสะอาดข้อมูลเหลือ 2,049,280 แถว
+To run this project, download the dataset from Kaggle and place the file in:
 
-คุณลักษณะที่ใช้ในการจัดกลุ่มมี 3 รายการ ได้แก่
-- Global_active_power (กำลังไฟฟ้าจริง)
-- Global_intensity (กระแสไฟฟ้า)
-- Voltage (แรงดันไฟฟ้า)
+`ML-02-Clustering/dataset/household_power_consumption.txt`
+
+### Selected Features
+
+Three features are selected for K-Means clustering:
+
+- `Global_active_power` (Active Power)
+- `Global_intensity` (Current Intensity)
+- `Voltage` (Voltage)
+
+### ภาษาไทย
+
+โครงงานนี้ใช้ชุดข้อมูล **Household Electric Power Consumption** ซึ่งเป็นข้อมูลการใช้พลังงานไฟฟ้าของครัวเรือน
+
+- **แหล่งข้อมูล:** Kaggle
+- **ชื่อไฟล์:** `household_power_consumption.txt`
+- **จำนวนข้อมูลเริ่มต้น:**
 
 ## 3. Project Structure | โครงสร้างโปรเจกต์
 
