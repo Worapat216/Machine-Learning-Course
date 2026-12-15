@@ -1,4 +1,3 @@
-:::writing{variant="document" id="72518"}
 # ML-02: Clustering
 # การจัดกลุ่มข้อมูลด้วย K-Means
 
